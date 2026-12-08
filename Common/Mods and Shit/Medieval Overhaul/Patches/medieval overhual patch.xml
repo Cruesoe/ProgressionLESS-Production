@@ -331,7 +331,6 @@
                       <xpath>Defs/ResearchProjectDef[defName="Ferny_ResearchBench"]/prerequisites</xpath>
                       <value>
                         <prerequisites>
-                          <li>VFEC_CraftingBench</li>
                           <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_Tables</li>
                         </prerequisites>
                       </value>
@@ -447,6 +446,7 @@
 				<li Class="PatchOperationFindMod">
 					<mods>
 					<li>Appliances Expanded</li>
+                    <li>Chemfuel Appliances Expanded (Continued)</li>
 					</mods>
 					<match Class="PatchOperationSequence">
 					<operations>
@@ -519,6 +519,7 @@
           <Operation Class="PatchOperationFindMod">
             <mods>
               <li>Appliances Expanded</li>
+              <li>Chemfuel Appliances Expanded (Continued)</li>
             </mods>
             <match Class="PatchOperationSequence">
               <operations>
@@ -563,5 +564,23 @@
 			</researchPrerequisites>
 		</value>
 	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="DankPyon_Make_RepairTools" or defName="DankPyon_Make_RepairToolsBulk"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Ferny_Workbench</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DankPyon_Furnace"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Stonecutting</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
 
 </Patch>

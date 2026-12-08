@@ -33,7 +33,7 @@ Keeps all of the original's mod support:
 [list]
 [*]Medieval Overhaul and VFE Medieval 2.
 [*]Vanilla Furniture Expanded - Production.
-[*]Appliances Expanded and Vanilla Chemfuel Expanded.
+[*]Appliances Expanded (or its Continued version) and Vanilla Chemfuel Expanded.
 [*]Vanilla Helixien Gas Expanded and Helixien Gas Production.
 [*]Industrial Hardleather Concrete and Cheese.
 [*]Alpha Crafts, Alpha Biomes and Mythic Ages Megafauna Bestiary.

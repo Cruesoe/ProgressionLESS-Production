@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Reel's Expanded Storage adds a power trader to the otherwise passive facility. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFE_DrugCabinet" and comps/li/compClass="CompPowerTrader"]/researchPrerequisites[not(li="Electricity")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VFE_DrugCabinet"]/researchPrerequisites</xpath>
+      <value>
+        <li>Electricity</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

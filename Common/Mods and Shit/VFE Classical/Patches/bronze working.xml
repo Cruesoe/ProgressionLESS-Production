@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Classical places a list inside a scalar research field. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="VFEC_Make_Bronze"]/researchPrerequisite[li="VFEC_BronzeWorking"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="VFEC_Make_Bronze"]/researchPrerequisite[li="VFEC_BronzeWorking"]</xpath>
+      <value><researchPrerequisite>VFEC_BronzeWorking</researchPrerequisite></value>
+    </match>
+  </Operation>
+  <!-- The Medieval Overhaul integration hides the Classical crafting bench. Keep both smithies. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Workbench"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="VFEC_Make_Bronze"]/recipeUsers[not(li="DankPyon_Workbench")]</xpath>
+      <value><li>DankPyon_Workbench</li></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="VFEC_Make_Bronze"]/recipeUsers[not(li="VFEC_CraftingBench")]</xpath>
+      <value><li>VFEC_CraftingBench</li></value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[starts-with(defName, "DankPyon_Make_Timber") and not(researchPrerequisites)]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Fire</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>

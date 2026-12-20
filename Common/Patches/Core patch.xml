@@ -122,4 +122,13 @@
     </value>
   </Operation>
 
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_ComponentIndustrial" and not(researchPrerequisites)]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Fabrication</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
 </Patch>

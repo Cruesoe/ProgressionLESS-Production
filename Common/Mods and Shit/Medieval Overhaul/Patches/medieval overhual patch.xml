@@ -77,6 +77,15 @@
 		</value>
 	</Operation>
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DankPyon_IceCellar"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Ferny_Ice</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="DankPyon_MendingBench"]/researchPrerequisites</xpath>
 		<value>
